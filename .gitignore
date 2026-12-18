@@ -1,0 +1,11 @@
+# Build artifacts
+/target/
+*.pdb
+*.ilk
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
